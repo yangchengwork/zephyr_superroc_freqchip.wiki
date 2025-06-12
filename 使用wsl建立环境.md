@@ -22,3 +22,9 @@ wsl --import FrZephyr .\work\wsl\freqchip_zephyr Ubuntn-20.04-zephyr
 wsl --manage FrZephyr --set-default-user gump
 ```
 
+# 上面有错误，完全放弃
+
+因为自己印象中是使用Ubuntu 20.04，但其实现在已经最低要求22.04。所以自己使用24.04重新建立
+
+
+
